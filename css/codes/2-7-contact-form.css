@@ -1,0 +1,76 @@
+body {
+  background-color:hsla(180, 55%, 74%, 0.708);
+}
+
+.form-container {
+  background-color:white;
+  border-radius:10px;
+  display:block;
+  margin:20% 35%;
+  padding:10px;
+  width:30%;
+}
+
+h2 {
+  text-align:center;
+  font-family:Monaco;
+}
+
+input {
+  margin:10px auto;
+  display:block;
+  width:40%;
+  padding:10px;
+}
+/*
+#emailBox {
+  margin:10px auto;
+  display:block;
+}
+*/
+
+textarea {
+  margin:10px auto;
+  display:block;
+  width:50%;
+  padding:10%;
+}
+
+label {
+  display:block;
+  text-align:center;
+  font-family:Monaco;
+  color:black;
+  margin:10px;
+}
+/*
+#emailId {
+  display:block;
+  text-align:center;
+  font-family:Monaco;
+  color:black;
+  margin:10px;
+}
+
+#messageId {
+  display:block;
+  text-align:center;
+  font-family:Monaco;
+  color:black;
+  margin:10px;
+}
+*/
+
+
+button {
+  background-color:hsl(120, 44%, 54%);
+  color:white;
+  border-radius:5px;
+  display:block;
+  margin:auto;
+  font-size:1.1em;
+}
+
+button:hover {
+  background-color:crimson;
+}
