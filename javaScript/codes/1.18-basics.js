@@ -9,3 +9,4 @@ const findLongestWordLength=(str)=>{
 
   n3 = Math.max(...n2);
   return n3;
+}
