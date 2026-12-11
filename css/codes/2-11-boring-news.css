@@ -1,0 +1,40 @@
+html {
+  font-size:24px;
+}
+
+.newspaper {
+  font-size:16px;
+  font-family:Open Sans, sans-serif;
+}
+
+.name {
+  font-size:2rem;
+  font-family:Times New Roman,serif;
+  text-transform:uppercase;
+}
+
+.headline {
+  font-size:2em;
+  font-weight:bold;
+}
+
+.sub-headline {
+  font-weight:100;
+  font-size:1.5em;
+  font-style:italic;
+}
+
+.author {
+  font-weight:bold;
+  text-transform:uppercase;
+}
+
+.text {
+  text-indent:20px;
+  line-height:2em;
+}
+
+.text::first-letter {
+  font-weight:bold;
+  font-size:2em;
+}
