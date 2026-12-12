@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #d8bfd8;
+}
+
+/*here height auto is the right call since if we fix something like height 80percentage then with body height set to viewport 100 for a mobile it takes like 500px or so, so when we do 80percent of 500 which is 400 and our total height of three cards take more space than them which is 280*3 - 840px*/
+#playing-cards {
+  display: flex;
+  gap: 20px;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 60%;
+  height: auto;
+  border: 1px solid black;
+  box-shadow: 1px 1px 3px 1px hsla(0, 0%, 38%, 0.597);
+  border-radius: 5px;
+  min-height: 60vh;
+  margin: 10% auto;
+  align-content: center;
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: clamp(200px, 28%, 280px);
+  aspect-ratio: 5 / 7;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 6px;
+  background-color: white;
+}
+
+/* remember align-self is for the flex items in the flex container we can also use order too 0-->n  */
+
+.left,
+.right,
+.middle {
+  padding: 0.5em;
+}
+
+.left {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+}
+
+.middle {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.right {
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  transform: rotate(180deg);
+}
+
+span {
+  font-weight: bold;
+  font-size: 2em;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
